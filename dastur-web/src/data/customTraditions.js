@@ -1,0 +1,32 @@
+export const customTraditions = [
+  { id: 201, slug: 'konakasy', customGroup: 'hospitality', title: 'Қонақасы', titleRu: 'Угощение гостя', history: 'Казахи делили гостей на виды и угощали одинаково. Отказавший платил штраф.', meaning: 'Гостеприимство — священная обязанность.' },
+  { id: 202, slug: 'konakkade', customGroup: 'hospitality', title: 'Қонаққаде', titleRu: 'Песня в подарок хозяину', history: 'Хозяин мог попросить гостя спеть или сыграть.', meaning: 'Искусство укрепляет общение.' },
+  { id: 203, slug: 'erulik', customGroup: 'hospitality', title: 'Ерулік', titleRu: 'Встреча новосёлов', history: 'В честь новосёлов соседи устраивали праздник и помогали бытом.', meaning: 'Поддержка ускоряет адаптацию.' },
+  { id: 204, slug: 'suiyinshi', customGroup: 'hospitality', title: 'Сүйінші', titleRu: 'Награда за добрую весть', history: 'За добрую новость вестнику дарили ценный подарок.', meaning: 'Добрая весть заслуживает благодарности.' },
+  { id: 205, slug: 'at-mingizin-shapan-zabu', customGroup: 'hospitality', title: 'Ат мінгізіп шапан жабу', titleRu: 'Конь и чапан — высший почёт', history: 'Почётным людям дарили коня и чапан.', meaning: 'Признание заслуг перед общиной.' },
+  { id: 206, slug: 'bes-zhaksy', customGroup: 'hospitality', title: 'Бес жақсы', titleRu: 'Пять даров', history: 'Пять особо ценных даров для самых уважаемых людей.', meaning: 'Высшая форма признательности.' },
+  { id: 207, slug: 'baygazy', customGroup: 'hospitality', title: 'Байғазы', titleRu: 'Подарок за обновку', history: 'Традиция дарить подарок человеку за новую вещь.', meaning: 'Разделение радости обновления.' },
+  { id: 208, slug: 'korim', customGroup: 'hospitality', title: 'Көрімдік', titleRu: 'Подарок за право увидеть', history: 'Дар хозяевам за возможность увидеть невестку или младенца.', meaning: 'Почтение семье и событию.' },
+  { id: 209, slug: 'shashu', customGroup: 'hospitality', title: 'Шашу', titleRu: 'Осыпание гостей', history: 'Осыпание конфетами и монетами на праздниках.', meaning: 'Символ счастья и изобилия.' },
+  { id: 210, slug: 'asar', customGroup: 'mutual', title: 'Асар', titleRu: 'Коллективная помощь', history: 'Соседи и родные вместе выполняли тяжёлую работу для одной семьи.', meaning: 'Взаимопомощь как норма жизни.' },
+  { id: 211, slug: 'zhylu', customGroup: 'mutual', title: 'Жылу', titleRu: 'Помощь пострадавшим', history: 'Поддержка пострадавших от бедствий скотом, одеждой, материалами.', meaning: 'Солидарность общины в беде.' },
+  { id: 212, slug: 'tyiym', customGroup: 'rules', title: 'Тыйым', titleRu: 'Система запретов', history: 'Неписаные поведенческие запреты на каждый день.', meaning: 'Кодекс уважения и порядка.' },
+  { id: 213, slug: 'tize-bugu', customGroup: 'rules', title: 'Тізе бүгу', titleRu: 'Преклонение колена', history: 'Знак уважения хозяину дома при входе.', meaning: 'Телесный язык почтения.' },
+  { id: 214, slug: 'zheti-ata', customGroup: 'rules', title: 'Жеті ата', titleRu: 'Семь предков', history: 'Обязанность знать родословную до седьмого предка и запрет на брак.', meaning: 'Память о предках как основа идентичности.' },
+  { id: 215, slug: 'arasha', customGroup: 'rules', title: 'Арашa', titleRu: 'Слово остановки', history: 'Команда для прекращения драки или скандала.', meaning: 'Общественный механизм примирения.' },
+  { id: 216, slug: 'tokyмkagar', customGroup: 'journey', title: 'Тоқымқағар', titleRu: 'Проводы в дорогу', history: 'Праздничные проводы перед дальней дорогой.', meaning: 'Защита путника благопожеланиями.' },
+  { id: 217, slug: 'tugan-zherde-aunatu', customGroup: 'journey', title: 'Туған жерге аунату', titleRu: 'Обвалять в родной земле', history: 'Вернувшегося издалека обваливали в родной земле.', meaning: 'Связь человека с родиной.' },
+  { id: 401, slug: 'asyk-atu', customGroup: 'games', title: 'Асық ату', titleRu: 'Игра в косточки', history: 'Детская игра, ставшая национальным спортом.', meaning: 'Точность, стратегия, ловкость.' },
+  { id: 402, slug: 'kures', customGroup: 'games', title: 'Күрес', titleRu: 'Казахская борьба', history: 'Традиционная борьба на праздниках.', meaning: 'Сила, честь, состязательность.' },
+  { id: 403, slug: 'togyz-kumalak', customGroup: 'games', title: 'Тоғызқұмалақ', titleRu: 'Алгебра пастухов', history: 'Логическая игра на основе числа 9.', meaning: 'Развитие мышления и расчёта.' },
+  { id: 404, slug: 'kyz-kuu', customGroup: 'games', title: 'Қыз қуу', titleRu: 'Догони девушку', history: 'Конная игра-состязание между девушкой и джигитом.', meaning: 'Смелость и уважение к сопернику.' },
+  { id: 405, slug: 'audaryspak', customGroup: 'games', title: 'Аударыспақ', titleRu: 'Перетягивание из седла', history: 'Всадники пытаются стянуть друг друга с коня.', meaning: 'Мастерство верховой борьбы.' },
+]
+
+export const customGroupLabels = {
+  hospitality: 'Гостеприимство',
+  mutual: 'Взаимопомощь',
+  rules: 'Запреты',
+  journey: 'Путь',
+  games: 'Игры',
+}
